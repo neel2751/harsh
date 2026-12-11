@@ -393,3 +393,26 @@
 
 .gl-card,.gl-fr-w,.gl-fig{position:relative;will-change:transform}
 .gl-fr-w{transform-style:flat}
+
+/* ---- light hero (matches the site) ---- */
+.gl-hero{background:linear-gradient(180deg,#FAEDE5 0%,#FFF6F0 65%,#fff 100%);color:var(--ink)}
+.gl-hero .gl-grain::before{background-image:radial-gradient(circle at 20% 30%,#000 .5px,transparent 1px),radial-gradient(circle at 70% 60%,#000 .5px,transparent 1px),radial-gradient(circle at 40% 80%,#000 .5px,transparent 1px);opacity:.05}
+.gl-hero .gl-stripes{background-image:repeating-linear-gradient(45deg,#000 0 1px,transparent 1px 8px);opacity:.035}
+.gl-hero .gl-glow{background:radial-gradient(circle,rgba(232,101,26,.2),rgba(232,101,26,0) 65%)}
+.gl-hero .gl-h1{color:var(--ink)}
+.gl-hero .gl-lead{color:#4d423b}
+.gl-hero .gl-bullets p{color:var(--ink)}
+.gl-hero .gl-btn-l{border-color:var(--ink);color:var(--ink)}
+.gl-hero .gl-btn-l:hover{border-color:var(--o);color:var(--o)}
+.gl-hero .gl-legend{position:static;margin:1.5rem auto 0;max-width:560px;color:var(--g3)}
+.gl-hero .gl-wcap{margin-top:1.5rem;color:#8a7a6e}
+.gl-hero .gl-sym .s2{color:#b8a89c}.gl-hero .gl-sym .s3{color:#8a7a6e}
+.gl-hero .gl-strip{border-top-color:#e8d5c8}
+.gl-hero .gl-strip-h h2{color:var(--ink)}
+.gl-hero .gl-strip-h>p{color:#5a4f47}
+.gl-hero .gl-eyebrow.gl-g6{color:#8a7a6e}
+.gl-hero .gl-strip-line{background:linear-gradient(90deg,#e0cfc3,rgba(232,101,26,.5),#e0cfc3)}
+.gl-hero .gl-yr{background:#fff;color:var(--ink);border-color:#b8a89c}
+.gl-hero .gl-yr.is-now,.gl-hero .gl-yr:hover{border-color:var(--o)}
+.gl-hero .gl-strip-ends{color:#8a7a6e}
+.gl-hero .gl-wheel-wrap{filter:drop-shadow(0 18px 30px rgba(232,101,26,.12))}

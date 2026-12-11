@@ -288,8 +288,8 @@
     return { c: c, w: r.width, h: r.height };
   }
   function particles(cv, n, alpha) {
-    var s = fit(cv), P = [], on = false;
-    function mk() { return { x: Math.random() * s.w, y: Math.random() * s.h, r: 0.6 + Math.random() * 1.8, vx: (Math.random() - .5) * .25, vy: -.1 - Math.random() * .3, a: .15 + Math.random() * alpha, o: Math.random() < .55 }; }
+    var s = fit(cv), P = [], on = false, light = cv.getAttribute('data-gl-canvas') === 'hero';
+    function mk() { return { x: Math.random() * s.w, y: Math.random() * s.h, r: 0.6 + Math.random() * 1.8, vx: (Math.random() - .5) * .25, vy: -.1 - Math.random() * .3, a: .15 + Math.random() * alpha, o: light ? true : Math.random() < .55 }; }
     for (var i = 0; i < n; i++) P.push(mk());
     function frame() {
       if (!on) return;
